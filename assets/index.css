@@ -7,7 +7,7 @@ body {
 
 @font-face {
     font-family: 'CursedTimer'; /*a name to be used later*/
-    src: url('./Fonts/CursedTimerUlil-Aznm.ttf'); /*URL to font*/
+    src: url('../Fonts/CursedTimerUlil-Aznm.ttf'); /*URL to font*/
 }
 
 .container {
