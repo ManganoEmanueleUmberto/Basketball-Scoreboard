@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="main-and-btn">
+                <div class="main-container" id="home">
+                    <h3 class="title" id="home-title">HOME</h3>
+                    <div class="points-container">
+                        <p id="home-points">0<p>   
+                    </div>
+                </div>
+             
+                <div class="button-container">
+                    <button class="points-button" id="home-btn-+1" onclick="add1PointHome()">+1</button>
+                    <button class="points-button" id="home-btn-+2" onclick="add2PointHome()">+2</button>
+                    <button class="points-button" id="home-btn-+3" onclick="add3PointHome()">+3</button>
+                </div> 
+            </div>
+           
+            
+            
+        <div class="main-and-btn">   
+                <div class="main-container">
+                    <h3 class="title" id="guest-title">GUEST</h3>
+                    <div class="points-container">
+                        <p id="guest-points">0<p>
+                    </div>
+                </div> 
+                 <div class="button-container">
+                    <button class="points-button" id="guest-btn-+1" onclick="add1PointGuest()">+1</button>
+                    <button class="points-button" id="guest-btn-+2" onclick="add2PointGuest()"">+2</button>
+                    <button class="points-button" id="guest-btn-+3" onclick="add3PointGuest()"">+3</button>
+                </div> 
+            </div> 
+                
+            </div>
+
+            <div id="reset-container"> 
+            
+                <button class="reset-btn" onclick="gameReset()">Start a new game</button>
+                
+            </div>
+        <script src="index.js"></script>
+    </body>
+</html>
